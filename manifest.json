@@ -1,0 +1,9 @@
+{
+  "name": "출근길 영어",
+  "short_name": "출근길 영어",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1c2e",
+  "theme_color": "#1f3a5f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

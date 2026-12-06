@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<title>출근길 영어</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="setup" class="screen">
+  <h1>출근길 영어</h1>
+  <p class="sub">듣고, 따라 말하고, 바로 확인해요.</p>
+
+  <section>
+    <h2>난이도</h2>
+    <div id="levels" class="chips"></div>
+  </section>
+
+  <section>
+    <h2>상황</h2>
+    <div id="situations" class="chips"></div>
+  </section>
+
+  <section>
+    <h2>학습 시간</h2>
+    <div id="durations" class="chips"></div>
+  </section>
+
+  <section>
+    <h2>말하기 속도</h2>
+    <div class="row">
+      <input type="range" id="rate" min="0.6" max="1.1" step="0.05">
+      <span id="rateLabel"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>연습 방식</h2>
+    <label class="opt"><input type="checkbox" id="koFirst"> 한국어 뜻을 먼저 듣고 영어로 말하기</label>
+    <label class="opt"><input type="checkbox" id="showText"> 화면에 문장 보여 주기</label>
+    <label class="opt">한 문장 최대 시도 횟수
+      <select id="tries"><option>1</option><option>2</option><option>3</option></select>
+    </label>
+  </section>
+
+  <p id="stats" class="stats"></p>
+  <p id="support" class="warn" hidden></p>
+
+  <button id="micTest" class="secondary">마이크 테스트</button>
+  <p id="micResult" class="small"></p>
+  <button id="startBtn" class="primary">연습 시작</button>
+</main>
+
+<main id="practice" class="screen" hidden>
+  <div class="top">
+    <span id="timer">00:00</span>
+    <span id="count">0문장</span>
+  </div>
+  <div id="status" class="status">준비 중</div>
+  <div id="en" class="en"></div>
+  <div id="ko" class="ko"></div>
+  <div id="heard" class="heard"></div>
+  <div id="score" class="score"></div>
+  <div class="controls">
+    <button id="pauseBtn" class="big">일시정지</button>
+    <button id="skipBtn" class="big secondary">다음 문장</button>
+    <button id="stopBtn" class="big danger">끝내기</button>
+  </div>
+</main>
+
+<script src="sentences.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
